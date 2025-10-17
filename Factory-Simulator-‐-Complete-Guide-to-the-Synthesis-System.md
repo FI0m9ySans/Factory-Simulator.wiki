@@ -1,0 +1,2 @@
+🎮 Game Overview
+Factory Simulator - Synthesis System Edition is a deep simulation management game where players need to build and manage their own factories, produce products through production lines and synthesis systems, fulfill orders, expand production scale, and ultimately create an industrial empire.
