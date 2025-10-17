@@ -23,10 +23,10 @@ Production Line Basics
 
 Product Types
 
-Type	Production Time	Profit	Material Requirements
-Basic Product	Short	Low	Simple
-Intermediate Product	Medium	Medium	Medium
-Advanced Product	Long	High	Complex
+Type	Production Time	Profit	Material Requirements 
+Basic Product	Short	Low	Simple 
+Intermediate Product	Medium	Medium	Medium 
+Advanced Product	Long	High	Complex 
 
 Production Strategies
 1. Balanced Production: Avoid focusing on a single product.
