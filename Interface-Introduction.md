@@ -2,15 +2,7 @@
 
 Main Interface Layout
 
-> ┌────────────────────────────────────────┐
-> │             Title Bar and Menu         │
-> ├─────────────┬──────────────────────────┤
-> │             │                          │
-> │Control Panel│       Status Display Area│
-> │             │                          │
-> ├─────────────┴──────────────────────────┤
-> │             Event Log Area             │
-> └────────────────────────────────────────┘
+<img width="1360" height="720" alt="image" src="https://github.com/user-attachments/assets/c04504fd-98d4-4800-9ae9-2451a749e3b3" />
 
 Control Panel Functions
 * Time Control: Advance game time (1 hour/8 hours/next day)
