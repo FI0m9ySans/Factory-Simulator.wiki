@@ -22,15 +22,7 @@ Raw Materials → Basic Products → Synthesized Materials → Advanced Products
 
 - Just-In-Time Production: Reduce inventory backlog
 
-Technology Development Path
-text
-Phase 1: Basic Production (Wooden Chairs, Wooden Tables)
-    ↓
-Phase 2: Material Synthesis (Metal Plates)
-    ↓
-Phase 3: Product Upgrades (Advanced Chairs)
-    ↓
-Phase 4: Complete Industrial Chain
+<img width="535" height="402" alt="image" src="https://github.com/user-attachments/assets/81ee96f3-a94e-4c89-9255-6f9f6837a05e" />
 
 Risk Management
 1. Financial Risk: Maintain sufficient cash reserves
