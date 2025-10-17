@@ -21,12 +21,7 @@ Production Line Basics
 
 * Each level increase adds 20% efficiency.
 
-Product Types
-
-Type	Production Time	Profit	Material Requirements 
-Basic Product	Short	Low	Simple 
-Intermediate Product	Medium	Medium	Medium 
-Advanced Product	Long	High	Complex 
+<img width="708" height="385" alt="image" src="https://github.com/user-attachments/assets/f16f9044-d408-4a1a-a252-442a5f5a75c3" />
 
 Production Strategies
 1. Balanced Production: Avoid focusing on a single product.
