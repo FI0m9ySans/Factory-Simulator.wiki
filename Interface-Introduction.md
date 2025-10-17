@@ -2,15 +2,15 @@
 
 Main Interface Layout
 
-┌────────────────────────────────────────┐
-│             Title Bar and Menu         │
-├─────────────┬──────────────────────────┤
-│             │                          │
-│Control Panel│       Status Display Area│
-│             │                          │
-├─────────────┴──────────────────────────┤
-│             Event Log Area             │
-└────────────────────────────────────────┘
+> ┌────────────────────────────────────────┐
+> │             Title Bar and Menu         │
+> ├─────────────┬──────────────────────────┤
+> │             │                          │
+> │Control Panel│       Status Display Area│
+> │             │                          │
+> ├─────────────┴──────────────────────────┤
+> │             Event Log Area             │
+> └────────────────────────────────────────┘
 
 Control Panel Functions
 * Time Control: Advance game time (1 hour/8 hours/next day)
